@@ -2,92 +2,101 @@
 
 A modern, responsive portfolio website built with clean HTML, CSS, and JavaScript.
 
-## 🚀 Features
+## 🚀 Quick Start
 
-- **Responsive Design**: Optimized for mobile, tablet, and desktop
-- **Accessibility**: WCAG compliant with proper ARIA labels and keyboard navigation
-- **Performance**: Optimized loading with deferred scripts and preloaded resources
-- **Modern CSS**: Uses CSS Grid, Flexbox, and custom properties
-- **Interactive Menu**: Mobile-friendly navigation with smooth animations
-- **SEO Optimized**: Meta tags, Open Graph, and structured data
-- **Smooth Scrolling**: Enhanced navigation experience
+### Option 1: Simple Local Development
+```bash
+# Start development server
+npm run dev
+# or
+python3 -m http.server 8000
+```
+Visit: http://localhost:8000
 
-## 🛠️ Technologies Used
+### Option 2: Full-Featured Server
+```bash
+# Install dependencies
+npm install
 
-- **HTML5**: Semantic markup and accessibility features
-- **CSS3**: Modern styling with CSS Grid, Flexbox, and animations
-- **JavaScript (ES6+)**: Interactive functionality and DOM manipulation
-- **Responsive Images**: Optimized for all device sizes
+# Start production server
+npm start
+```
+Visit: http://localhost:3000
 
-## 📱 Browser Support
+## 📦 Installation & Setup
 
-- Chrome 90+
-- Firefox 88+
-- Safari 14+
-- Edge 90+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/portfolio.git
+   cd portfolio
+   ```
 
-## 🚀 Getting Started
+2. **Install dependencies** (for advanced features)
+   ```bash
+   npm install
+   ```
 
-1. Clone the repository
-2. Open `index.html` in your browser or use a local server
-3. For development, use: `python3 -m http.server 8000`
+3. **Start development**
+   ```bash
+   npm run dev          # Simple server
+   npm start           # Full server with optimizations
+   npm run serve       # Production server
+   ```
 
-## 📁 File Structure
+## 🛠️ Available Scripts
+
+- `npm run dev` - Start simple development server (Python)
+- `npm start` - Start production server (Node.js/Express)
+- `npm run serve` - Alternative production server
+- `npm run build` - Build for production (copy files to dist/)
+- `npm run preview` - Preview production build
+- `npm run deploy` - Run deployment script
+- `./deploy.sh` - Interactive deployment menu
+
+## 🚀 Deployment Options
+
+### 1. GitHub Pages (Free)
+```bash
+./deploy.sh github
+```
+Or enable GitHub Actions in repository settings.
+
+### 2. Netlify (Free with CDN)
+- Connect your GitHub repo to Netlify
+- Automatic deployments on push
+- Custom domain support
+
+### 3. Vercel (Free with CDN)
+- Connect your GitHub repo to Vercel
+- Automatic deployments on push
+- Custom domain support
+
+### 4. Docker (Containerized)
+```bash
+./deploy.sh docker
+docker build -t portfolio .
+docker run -p 8080:80 portfolio
+```
+
+### 5. Traditional Hosting
+- Upload files to any web server
+- Works on Apache, Nginx, or any static hosting
+
+## 📁 Project Structure
 
 ```
 portfolio/
-├── index.html      # Main HTML file
-├── styles.css      # All styling
-├── script.js       # JavaScript functionality
-└── README.md       # This file
+├── index.html          # Main portfolio page
+├── styles.css          # Responsive styling
+├── script.js           # Interactive functionality
+├── server.js           # Node.js server (optional)
+├── package.json        # NPM configuration
+├── deploy.sh           # Deployment script
+├── vercel.json         # Vercel configuration
+├── netlify.toml        # Netlify configuration
+├── .github/
+│   └── workflows/
+│       └── deploy.yml  # GitHub Actions
+├── README.md           # This file
+└── .gitignore          # Git exclusions
 ```
-
-## 🎨 Customization
-
-### Colors
-Edit the CSS custom properties in `:root` to change the color scheme:
-
-```css
-:root {
-  --teal: #0f766e;    /* Primary color */
-  --amber: #f59e0b;   /* Accent color */
-  --ink: #0f172a;     /* Text color */
-  /* ... */
-}
-```
-
-### Content
-Update the HTML content in `index.html`:
-- Personal information in the hero section
-- Portfolio items in the work section
-- Contact information and social links
-
-## 🔧 Development
-
-### Performance Optimizations
-- CSS is preloaded for faster rendering
-- JavaScript uses `defer` for non-blocking execution
-- Images are optimized and lazy-loaded where applicable
-
-### Accessibility Features
-- Semantic HTML structure
-- ARIA labels and roles
-- Keyboard navigation support
-- Screen reader announcements
-- Focus management for mobile menu
-
-## 📈 Future Enhancements
-
-- [ ] Dark mode toggle
-- [ ] Contact form with validation
-- [ ] Portfolio project filtering
-- [ ] Service worker for offline functionality
-- [ ] Analytics integration
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-Built with ❤️ by Mofidul Moktar

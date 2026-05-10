@@ -1,0 +1,48 @@
+{
+  "name": "mofidul-portfolio",
+  "version": "1.0.0",
+  "description": "Modern responsive portfolio website for Mofidul Moktar",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "python3 -m http.server 8000",
+    "serve": "node server.js",
+    "simple-serve": "python3 -m http.server 8000",
+    "build": "mkdir -p dist && cp *.html *.css *.js dist/ 2>/dev/null || true && echo 'Build complete'",
+    "preview": "npm run build && cd dist && python3 -m http.server 3000",
+    "deploy": "./deploy.sh",
+    "docker-build": "docker build -t portfolio .",
+    "docker-run": "docker run -p 8080:80 portfolio",
+    "lint": "echo 'No linting configured yet'",
+    "test": "echo 'No tests configured yet'"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "compression": "^1.7.4",
+    "helmet": "^7.0.0"
+  },
+  "keywords": [
+    "portfolio",
+    "web-development",
+    "frontend",
+    "responsive",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Mofidul Moktar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/portfolio.git"
+  },
+  "homepage": "https://yourusername.github.io/portfolio",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not dead"
+  ]
+}
