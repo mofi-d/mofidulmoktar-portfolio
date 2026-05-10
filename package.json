@@ -1,7 +1,7 @@
 {
-  "name": "mofidul-portfolio",
+  "name": "mofidulmoktar-portfolio",
   "version": "1.0.0",
-  "description": "Modern responsive portfolio website for Mofidul Moktar",
+  "description": "Professional portfolio website showcasing frontend development projects, skills, and experience. Live at mofidulmoktar.com",
   "main": "index.html",
   "scripts": {
     "start": "node server.js",
@@ -34,9 +34,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/portfolio.git"
+    "url": "git+https://github.com/mofidulmoktar/mofidulmoktar-portfolio.git"
   },
-  "homepage": "https://yourusername.github.io/portfolio",
+  "homepage": "https://mofidulmoktar.com",
   "engines": {
     "node": ">=14.0.0"
   },

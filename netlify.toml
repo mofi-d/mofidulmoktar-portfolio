@@ -2,6 +2,9 @@
   publish = "."
   command = "echo 'No build step required'"
 
+[context.production]
+  command = "echo 'Building for production'"
+
 [[redirects]]
   from = "/*"
   to = "/index.html"

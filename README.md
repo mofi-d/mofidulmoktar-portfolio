@@ -27,8 +27,8 @@ Visit: http://localhost:3000
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/portfolio.git
-   cd portfolio
+   git clone https://github.com/mofidulmoktar/mofidulmoktar-portfolio.git
+   cd mofidulmoktar-portfolio
    ```
 
 2. **Install dependencies** (for advanced features)

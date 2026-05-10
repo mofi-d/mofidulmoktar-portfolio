@@ -48,6 +48,7 @@ app.use((err, req, res, next) => {
 app.listen(port, () => {
   console.log(`🚀 Portfolio server running at http://localhost:${port}`);
   console.log(`📱 Open in browser: http://localhost:${port}`);
+  console.log(`🌐 Production domain: https://mofidulmoktar.com`);
   console.log(`🌐 Ready for deployment to Heroku, Railway, Render, etc.`);
 });
 
